@@ -1,28 +1,30 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T20:45:13Z",
+  "generated_at": "2026-11-30T20:45:13Z",
   "fingerprint": "1c7cc9309e81eccfc520e9a225b78c08c52cf44991d31e53557c22ec1c1045b5",
   "model": "gemini-3.8-flash",
-  "feed_sha256": "11b1a83b60d3aa07e37939cdbe614321729cd635759a1571134d43f57edc7c5e",
-  "characters": 1826,
+  "feed_sha256": "705041bcc335f13a1f321e1357c943318b66b7c273c2dd2162936a2560d0de3b",
+  "characters": 1850,
   "unconfirmed_topics": [
+    "products",
     "services"
   ],
-  "search_query_count": 9,
+  "search_query_count": 4,
   "api_attempts": 2,
   "usage": [
     {
       "stage": "research",
-      "promptTokenCount": 1950,
-      "candidatesTokenCount": 4176,
-      "thoughtsTokenCount": 2051,
-      "totalTokenCount": 8177
+      "promptTokenCount": 802,
+      "candidatesTokenCount": 4337,
+      "thoughtsTokenCount": 1623,
+      "totalTokenCount": 6762
     },
     {
       "stage": "edit",
-      "promptTokenCount": 8952,
-      "candidatesTokenCount": 1786,
-      "totalTokenCount": 10738
+      "promptTokenCount": 7573,
+      "candidatesTokenCount": 1737,
+      "thoughtsTokenCount": 1084,
+      "totalTokenCount": 10394
     }
   ]
 }
